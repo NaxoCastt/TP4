@@ -1,6 +1,9 @@
 <?php
-include_once '../../controller/Ejercicio5/Ejercicio5.php';
-$obj = new Ejercicio5();
+include_once(__DIR__ . '/../../controller/autoCtrl.php');
+include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+
+$obj = new PersonaCtrl();
 $arrayAutos = $obj->AutosDePersona();
 if (empty($arrayAutos)) {
 

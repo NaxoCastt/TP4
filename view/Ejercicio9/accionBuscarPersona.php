@@ -4,10 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 8</title>
+    <title>Ejercicio 9</title>
     <link rel="stylesheet" href="../css/estilosHeader.css">
     <link rel="stylesheet" href="../css/estilosParaFooter.css">
-    <link rel="stylesheet" href="../css/ejercicio6.css">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
@@ -16,8 +15,10 @@
 <body class="d-flex flex-column justify-content-center align-items-center min-vh-100">
 
     <?php include_once '../Estructura/header.php';
-    include_once '../../controller/Ejercicio9/Ejercicio9.php';
-    $obj = new Ejercicio9();
+    include_once(__DIR__ . '/../../controller/autoCtrl.php');
+    include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+    $obj = new PersonaCtrl();
     $envio = $obj->encontrarPersona();
     $dniNuevo = encapsuladorMetodos();
 
@@ -82,10 +83,10 @@
 
                     <div class="col-md-4">
                         <label for="domicilio" class="form-label text-light">Domicilio</label>
-                        <input type="text" class="form-control form-control-lg w-100"  id="domicilio"
-                            name="domicilio" required pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\s\-,\.]{5,100}$"
+                        <input type="text" class="form-control form-control-lg w-100" id="domicilio" name="domicilio"
+                            required pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\s\-,\.]{5,100}$"
                             placeholder="Ej: San Martín 1234, piso 2" value="<?php echo $envio->getDomicilio() ?>">
-                    </div> 
+                    </div>
                     <div class="invalid-feedback">
                         Ingresá un domicilio valido.
                     </div>

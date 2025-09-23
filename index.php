@@ -10,10 +10,10 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
-<body class="d-flex justify-content-center align-items-center">
+<body class="d-flex justify-content-center align-items-center h-100">
 
     <div
-        class="container m-3 bg-black w-75 h-75 p-3 gap-3 d-flex flex-column justify-content-center align-items-center rounded shadow-lg">
+        class="container m-3 bg-black w-75 h-100 p-3 gap-3 d-flex flex-column justify-content-center align-items-center rounded shadow-lg">
 
         <h1 class="text-center text-light">Trabajo practico numero 4</h1>
         <h2 class="text-center text-light">Grupo 8</h2>

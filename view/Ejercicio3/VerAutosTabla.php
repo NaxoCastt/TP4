@@ -1,6 +1,8 @@
 <?php
-include_once '../../controller/Ejercicio3/Ejercicio3.php';
-$obj = new verAuto();
+include_once(__DIR__ . '/../../controller/autoCtrl.php');
+include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+$obj = new AutoCtrl();
 $arrayAutos = $obj->mostrarTodosAutos();
 if (empty($arrayAutos)) {
 

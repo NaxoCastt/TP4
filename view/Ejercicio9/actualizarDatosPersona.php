@@ -8,7 +8,7 @@ ini_set('display_errors', 1);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 8</title>
+    <title>Ejercicio 9</title>
     <link rel="stylesheet" href="../css/estilosHeader.css">
     <link rel="stylesheet" href="../css/estilosParaFooter.css">
 
@@ -25,22 +25,24 @@ ini_set('display_errors', 1);
         <h1 class="text-light">Modificar auto</h1>
 
         <?php
-        include_once '../../controller/Ejercicio9/Ejercicio9.php';
-        $carga = new Ejercicio9;
+        include_once(__DIR__ . '/../../controller/autoCtrl.php');
+        include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+        $carga = new PersonaCtrl();
         $resultado = $carga->modificarPersonita();
         if ($resultado) {
 
             echo '<h2 class="text-success">Datos modificados con exito</h2>';
             echo '<a href="buscarPersona.php" class="btn btn-light">Volver</a>';
 
-        }else {
+        } else {
 
 
             echo '<h2 class="text-danger">Los datos no pudieron ser cargados debido a un error en el servidor</h2>';
             echo '<a href="buscarPersona.php" class="btn btn-light">Volver</a>';
 
 
-        } 
+        }
 
         ?>
 

@@ -25,8 +25,10 @@ ini_set('display_errors', 1);
         <h1 class="text-light">Modificar auto</h1>
 
         <?php
-        include_once '../../controller/Ejercicio8/Ejercicio8.php';
-        $carga = new Ejercicio8;
+        include_once(__DIR__ . '/../../controller/autoCtrl.php');
+        include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+        $carga = new AutoCtrl();
         $resultado = $carga->cambiarDatosAuto();
         if ($resultado == 0) {
 
@@ -43,7 +45,7 @@ ini_set('display_errors', 1);
             echo '<a href="cambioDuenio.php" class="btn btn-light">Volver</a>';
 
 
-        } 
+        }
 
         ?>
 

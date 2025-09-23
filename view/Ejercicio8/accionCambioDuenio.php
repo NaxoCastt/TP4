@@ -16,8 +16,10 @@
 <body class="d-flex flex-column justify-content-center align-items-center min-vh-100">
 
     <?php include_once '../Estructura/header.php';
-    include_once '../../controller/Ejercicio4/Ejercicio4.php';
-    $obj = new Ejercicio4();
+    include_once(__DIR__ . '/../../controller/autoCtrl.php');
+    include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+    $obj = new AutoCtrl();
     $envio = $obj->buscarAuto();
     $dniNuevo = encapsuladorMetodos();
 
@@ -43,7 +45,7 @@
                     <input type="hidden" name="patente" value="<?php echo $envio->getPatente() ?>">
                     <div class="col-md-4">
                         <label for="marca" class="form-label text-light">Marca</label>
-                        
+
                         <input type="text" class="form-control form-control-lg w-100" placeholder="Ford" id="marca"
                             name="marca" required minlength="2" maxlength="20" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ\s]+"
                             value="<?php echo $envio->getMarca() ?>">

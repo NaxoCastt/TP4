@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 4</title>
+    <title>Ejercicio 7</title>
     <link rel="stylesheet" href="../css/estilosHeader.css">
     <link rel="stylesheet" href="../css/estilosParaFooter.css">
     <link rel="stylesheet" href="../css/ejercicio6.css">
@@ -63,7 +63,7 @@
                 </div>
 
             </div>
-            <button type="submit" class="btn btn-light mb-3">Buscar</button>
+            <button type="submit" class="btn btn-light mb-3">Enviar</button>
         </form>
 
     </div>

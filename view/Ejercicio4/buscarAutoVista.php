@@ -21,8 +21,10 @@ error_reporting(E_ALL);
 
 
     <?php include_once '../Estructura/header.php';
-    include_once '../../controller/Ejercicio4/Ejercicio4.php';
-    $obj = new Ejercicio4();
+    include_once(__DIR__ . '/../../controller/autoCtrl.php');
+    include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+    $obj = new AutoCtrl();
 
     $resultado = $obj->buscarAuto(); ?>
     <div
@@ -30,7 +32,7 @@ error_reporting(E_ALL);
 
         <h1 class="text-light">Buscar auto</h1>
 
-        <?php 
+        <?php
         if ($resultado == null) {
 
             echo '<h1 class="text-light">Auto no encontrado</h1>';

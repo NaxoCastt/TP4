@@ -25,8 +25,9 @@ ini_set('display_errors', 1);
         <h1 class="text-light">Cargar persona</h1>
 
         <?php
-        include_once '../../controller/Ejercicio6/Ejercicio6.php';
-        $carga = new Ejercicio6();
+        include_once(__DIR__ . '/../../controller/personaCtrl.php');
+
+        $carga = new PersonaCtrl();
         $resultado = $carga->agregarPersonita();
         if ($resultado == 0) {
 

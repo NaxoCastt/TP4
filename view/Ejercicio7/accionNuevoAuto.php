@@ -8,7 +8,7 @@ ini_set('display_errors', 1);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 4</title>
+    <title>Ejercicio 7</title>
     <link rel="stylesheet" href="../css/estilosHeader.css">
     <link rel="stylesheet" href="../css/estilosParaFooter.css">
 
@@ -25,25 +25,26 @@ ini_set('display_errors', 1);
         <h1 class="text-light">Cargar auto</h1>
 
         <?php
-        include_once '../../controller/Ejercicio7/Ejercicio7.php';
-        $carga = new Ejercicio7;
+        include_once(__DIR__ . '/../../controller/autoCtrl.php');
+
+        $carga = new AutoCtrl();
         $resultado = $carga->agregarAutito();
         if ($resultado == 0) {
 
             echo '<h2 class="text-success">Auto cargado con exito</h2>';
             echo '<a href="nuevoAuto.php" class="btn btn-light">Volver</a>';
-            
+
         } else if ($resultado == 1) {
-            
+
             echo '<h2 class="text-danger">El auto ya fue registrado</h2>';
             echo '<a href="nuevoAuto.php" class="btn btn-light">Volver</a>';
         } else if ($resultado == 2) {
-            
+
             echo '<h2 class="text-danger">No se puede cargar el auto debido a que la persona no fue registrada</h2>';
             echo '<a href="../Ejercicio6/nuevaPersona.php" class="btn btn-light">Registrarse</a>';
-            
+
         } else if ($resultado == 3) {
-            
+
             echo '<h2 class="text-danger">La persona no pudo ser cargada debido a un error en el servidor</h2>';
             echo '<a href="nuevoAuto.php" class="btn btn-light">Volver</a>';
 
@@ -52,7 +53,7 @@ ini_set('display_errors', 1);
         ?>
 
 
-        
+
 
     </div>
 

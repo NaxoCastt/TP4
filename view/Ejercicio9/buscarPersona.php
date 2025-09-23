@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 4</title>
+    <title>Ejercicio 9</title>
     <link rel="stylesheet" href="../css/estilosHeader.css">
     <link rel="stylesheet" href="../css/estilosParaFooter.css">
 
@@ -30,7 +30,7 @@
                     Ingresá una patente valida.
                 </div>
             </div>
-            <button type="submit" class="btn btn-light">Buscar</button>
+            <button type="submit" class="btn btn-light">Listo</button>
         </form>
 
     </div>
