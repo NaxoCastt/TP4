@@ -6,7 +6,7 @@ $obj = new AutoCtrl();
 $arrayAutos = $obj->mostrarTodosAutos();
 if (empty($arrayAutos)) {
 
-    echo '<h1 class="text-light">No se encuentran autos cargados</h1>';
+    echo '<h1 class="text-light h-100">No se encuentran autos cargados</h1>';
 
 } else {
     ?>
